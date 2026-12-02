@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rozpoznaj depresję</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Besley:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Nagłówek / Nawigacja -->
+  <header class="site-header" id="strona-glowna">
+    <div class="container header-inner">
+      <a href="#strona-glowna" class="brand">
+        <img src="logo-leaf.png" alt="Logo Rozpoznaj depresję" class="brand-icon">
+        <span class="brand-name">Rozpoznaj depresję</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Główna nawigacja">
+        <a href="#strona-glowna" class="nav-link active">Strona główna</a>
+        <a href="#pomoc" class="nav-link">Pomoc</a>
+        <a href="#kontakt" class="nav-link">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sekcja Hero zgodna z projektem -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Depresja nie jest słabością</h1>
+          <a href="#kontakt" class="btn-hero">Zapisz się -&gt;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja dolna z projektu: Czym jest depresja? -->
+    <section class="about-section" id="czym-jest-depresja">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2 class="section-title">Czym jest depresja?</h2>
+          <p class="section-description">
+            Depresja to poważne zaburzenie psychiczne, które wpływa na sposób myślenia,
+            odczuwania i funkcjonowania na co dzień. Nie jest to chwilowy smutek ani zły
+            nastrój - to długotrwałe uczucie pustki, beznadziei i utraty energii.
+          </p>
+        </div>
+
+        <div class="about-actions">
+          <a href="#pomoc" class="btn-leaf">Dowiedz się więcej -&gt;</a>
+          <img src="logo-leaf.png" alt="Dekoracyjny listek" class="section-leaf-icon">
+        </div>
+      </div>
+    </section>
+
+    <!-- Dodatkowa sekcja dla działania odnośnika "Pomoc" i "Dowiedz się więcej" -->
+    <section class="help-section" id="pomoc">
+      <div class="container">
+        <h2 class="section-title">Gdzie szukać pomocy?</h2>
+        <p class="section-description help-intro">
+          Rozmowa ze specjalistą lub bliską osobą to pierwszy krok do odzyskania równowagi.
+          Nie musisz mierzyć się z tym samodzielnie.
+        </p>
+
+        <div class="help-grid">
+          <article class="help-card">
+            <h3>Konsultacja psychologiczna</h3>
+            <p>Indywidualne spotkania pozwalające zrozumieć źródło trudności i dobrać odpowiednią formę wsparcia.</p>
+          </article>
+          <article class="help-card">
+            <h3>Telefon zaufania</h3>
+            <p>Bezpłatna i anonimowa pomoc dla osób w kryzysie emocjonalnym, dostępna przez całą dobę.</p>
+          </article>
+          <article class="help-card">
+            <h3>Grupy wsparcia</h3>
+            <p>Bezpieczna przestrzeń do wymiany doświadczeń z osobami, które przechodzą przez podobne trudności.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja kontaktowa dla działania odnośnika "Kontakt" i przycisku "Zapisz się" -->
+    <section class="contact-section" id="kontakt">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <h2 class="section-title">Zapisz się na konsultację</h2>
+          <p class="section-description">
+            Zostaw swoje dane kontaktowe, a skontaktujemy się z Tobą, aby umówić dogodny termin rozmowy.
+          </p>
+        </div>
+
+        <form class="contact-form" id="signupForm">
+          <div class="form-group">
+            <label for="name">Imię</label>
+            <input type="text" id="name" name="name" placeholder="Twoje imię" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Adres e-mail lub telefon</label>
+            <input type="text" id="email" name="email" placeholder="np. anna@example.pl" required>
+          </div>
+          <button type="submit" class="btn-leaf btn-submit">Wyślij zgłoszenie -&gt;</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Rozpoznaj depresję</span>
+      <a href="#strona-glowna" class="back-to-top">Powrót na górę ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
